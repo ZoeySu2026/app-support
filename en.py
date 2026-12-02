@@ -259,6 +259,33 @@ APPS["zhuzi"] = {
 }
 
 
+APPS["zidong"] = {
+    "name": "Zidong (字動)",
+    "updated": "November 2026",
+    "sections": [
+        ("Photos and videos",
+         "<p>Only the photos or videos you pick with the system photo picker are copied into the app as backgrounds; "
+         "the app <strong>never reads or scans your photo library</strong>. Your work is written to Photos only when you tap save "
+         "(add-only permission).</p>"),
+        ("On-device processing",
+         "<p>Text animations, photo and video backgrounds and video export all run <strong>on your device</strong>. "
+         "A few templates use Apple's built-in Vision framework on device to find the main subject of a photo; results never leave the phone. "
+         "Your photos, videos and text are never uploaded and we cannot see them.</p>"),
+        ("Notifications",
+         "<p>Reminders for recurring posts, seasonal dates and anniversaries are <strong>local notifications</strong> scheduled on your phone; "
+         "no server is involved. Notification permission is optional.</p>"),
+        ("Data kept on your device",
+         "<p>Your works, imported media, brand kit (shop name, @handle, logo, colours), reminders and preferences live only in the app's sandbox. "
+         "Deleting the app deletes them. If you use iCloud or computer backups, iOS backups may include this app data according to your own settings.</p>"),
+        ("Purchases and subscriptions",
+         "<p>Zidong Pro is offered as a monthly subscription, a yearly subscription or a one-time lifetime purchase, all processed by "
+         "the <strong>Apple App Store</strong>. We never receive your name, card or payment details — only Apple's verification "
+         "of whether Pro has been purchased. Subscriptions renew automatically and can be cancelled any time in iPhone "
+         "Settings &rarr; your name &rarr; Subscriptions.</p>"),
+    ],
+}
+
+
 def _tail(email):
     return (
         "  <h2>Children</h2>\n"
